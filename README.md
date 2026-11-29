@@ -125,8 +125,7 @@ external validation.
 | **Nirali Verma** | Project Contributor | Data preparation, v1 model testing, and documentation |
 | **Subbannagari Deekshitha** | Project Contributor | UI testing, usability verification, and documentation |
 | **Rudra Singh Tomar** | Project Contributor | Clinical metric verification and validation support |
-| **Soumya Ranjan Jena** | Faculty Supervisor | Conceptualization, supervision, and manuscript drafting |
-| **Parag Kawaduji Gajbhiye** | Faculty Supervisor | Methodology guidance, supervision, and manuscript review |
+| **Parag Kawaduji Gajbhiye** | Faculty Supervisor | Methodology guidance, supervision |
 
 ## System Flow
 
