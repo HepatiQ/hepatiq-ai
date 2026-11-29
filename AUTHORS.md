@@ -29,9 +29,8 @@ The v1 implementation, its model, and its documentation remain part of this
 repository for reproducibility and comparison. Their authorship is not
 transferred or erased by the v2 rebuild.
 
-## Academic Supervision & Manuscript
+## Project Supervision
 
-Research conceptualization, academic supervision, and manuscript preparation:
+Research conceptualization, project supervision :
 
-- **Soumya Ranjan Jena** — Sharda University Agra | ORCID: [0000-0003-1099-5649](https://orcid.org)
 - **Parag Kawaduji Gajbhiye** — Sharda University Agra
