@@ -5,14 +5,14 @@
 # Data & ML
 pandas==3.1.2
 numpy==2.5.5
-scikit-learn==1.9.1
+scikit-learn==1.10.0
 xgboost==3.4.1
 shap==0.54.1
 skops==0.16.0
 
 # Backend API 
-fastapi==0.165.1
-uvicorn[standard]==0.55.0
+fastapi==0.167.0
+uvicorn[standard]==0.56.0
 joblib==1.6.0
 pydantic==2.14.4
 httpx==0.29.0
@@ -33,7 +33,7 @@ matplotlib==3.11.2
 # Testing / CI
 pytest==9.2.0
 pytest-cov==7.1.0
-ruff==0.17.6
+ruff==0.17.7
 pip-audit==2.10.1
 
 # Reports
