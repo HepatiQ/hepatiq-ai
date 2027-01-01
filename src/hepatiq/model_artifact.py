@@ -21,7 +21,6 @@ MANIFEST_SCHEMA_VERSION = 1
 # from the artifact being loaded; doing so defeats the purpose of the check.
 TRUSTED_MODEL_TYPES = (
     "numpy.dtype",
-    "sklearn.impute._iterative.IterativeImputer",
     "sklearn.impute._iterative._ImputerTriplet",
 )
 
